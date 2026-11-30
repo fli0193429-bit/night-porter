@@ -11,3 +11,5 @@ night-porter = "night_porter.cli:main"
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 
+[tool.setuptools]
+packages = ["night_porter"]
