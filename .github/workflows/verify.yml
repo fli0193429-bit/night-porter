@@ -1,0 +1,35 @@
+name: verify-night-porter
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  test-and-real-browser-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install project and Chromium
+        run: |
+          python -m pip install -e .
+          python -m playwright install --with-deps chromium
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Full browser fault-repair-verification run
+        run: python -m night_porter.cli run --fault broken | tee browser-run-result.json
+      - name: Verify audit chain
+        run: python scripts/verify_trace.py state/audit.jsonl
+      - name: Preserve real run evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: night-porter-real-browser-evidence
+          if-no-files-found: error
+          path: |
+            browser-run-result.json
+            state/audit.jsonl
+            state/registrations.sqlite
+            state/evidence.sqlite

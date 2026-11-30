@@ -1,0 +1,7 @@
+{
+  "name": "night-porter-preview",
+  "private": true,
+  "scripts": {
+    "dev": "python scripts/preview_server.py"
+  }
+}

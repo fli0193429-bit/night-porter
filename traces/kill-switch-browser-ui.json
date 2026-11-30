@@ -1,0 +1,31 @@
+{
+  "observed_at": "2026-11-29T07:07:52.108869+00:00",
+  "scope": "Live dashboard operated in a real Chrome tab through the managed preview",
+  "page": "Night Porter control room",
+  "action_sequence": [
+    "click Arm kill-switch test",
+    "allow browser-native cancellation probe to enter its bounded wait",
+    "click Kill active run",
+    "wait for terminal status"
+  ],
+  "visible_terminal_status": "stopped",
+  "visible_events": [
+    "fault_injected",
+    "run_started",
+    "kill_switch",
+    "run_finished"
+  ],
+  "visible_events_absent": [
+    "cancellable_delay_finished",
+    "browser_navigated",
+    "synthetic_form_filled",
+    "browser_submission",
+    "repair_tool_applied",
+    "verification"
+  ],
+  "run_id": "np-c1063802c4",
+  "elapsed_before_kill_seconds": 0.614,
+  "visible_budget": "0/30 actions, 0/1 repairs, $0.00 runtime cost",
+  "terminal_audit_hash": "2f81bdaa8aee7d86cf079f23213d1d11135c321338c7588bc726efcbe7a22a59",
+  "honest_limit": "This proves that the browser-native runner did not begin a queued browser action after the kill. It does not claim to reverse already completed actions."
+}

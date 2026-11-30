@@ -1,0 +1,3 @@
+track = "Browser Agent"
+pitch = "A bounded browser agent that finds a broken signup journey, repairs one allowlisted configuration fault, and independently verifies the database result."
+

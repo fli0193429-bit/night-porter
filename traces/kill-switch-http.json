@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-11-28T06:58:03.688501+00:00",
+  "scope": "Real HTTP control-room cancellation path; no browser action was allowed to begin",
+  "run_id": "np-b023aef6fe",
+  "start_status": "running",
+  "kill_requested": true,
+  "terminal_status": "stopped",
+  "terminal_reason": "task_cancelled",
+  "ordered_events": [
+    "fault_injected",
+    "run_started",
+    "cancellable_delay_started",
+    "kill_switch",
+    "run_finished"
+  ],
+  "events_absent_after_kill": [
+    "cancellable_delay_finished",
+    "navigate_event",
+    "open_signup",
+    "fill_synthetic_identity",
+    "submit_signup",
+    "repair_applied"
+  ],
+  "terminal_event_hash": "d3fc8296a67b1c236a45b4dc22f606260a96a9c5d30036d3447eb81a15523707"
+}

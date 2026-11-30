@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-11-27T19:14:53.564838+00:00",
+  "scope": "HTTP sandbox and independent verifier only; this is not represented as a browser-agent pass",
+  "broken_endpoint_status": 404,
+  "synthetic_registration": {
+    "ok": true,
+    "created": true,
+    "run_id": "np-http000000"
+  },
+  "independent_receipt": {
+    "receipt_id": 3,
+    "run_id": "np-http000000",
+    "count": 1,
+    "digest": "e71bb8da0fde4783d54341bc0494d5fda38aabde72a8c7307511792a95567324"
+  }
+}
